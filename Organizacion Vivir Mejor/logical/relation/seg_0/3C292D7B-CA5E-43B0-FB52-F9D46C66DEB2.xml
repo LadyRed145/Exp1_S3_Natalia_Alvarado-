@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="medico_medico" directorySegmentName="seg_0" id="3C292D7B-CA5E-43B0-FB52-F9D46C66DEB2">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-27 07:04:31 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<targetPk>B221FA61-65DB-2939-C5C6-97FB5DC03E59</targetPk>
+<identifying>false</identifying>
+<nameOnSource>supervisa:</nameOnSource>
+<nameOnTarget>supervisado por:</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1B7F96BC-3FE9-997C-A055-3DF7651E7367</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1B7F96BC-3FE9-997C-A055-3DF7651E7367</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

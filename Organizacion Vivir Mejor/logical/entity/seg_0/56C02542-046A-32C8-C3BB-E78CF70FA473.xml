@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="56C02542-046A-32C8-C3BB-E78CF70FA473" name="RESIDENCIA">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-27 06:41:10 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo_residencia" id="145EDA77-3078-8388-A36E-7E210D9B09A2">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-28 00:45:06 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="C268EC57-B356-5D4B-CD02-5909866BE549">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-28 00:45:49 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comuna" id="1C71EDDF-3FF7-CB81-C965-C3AD6EA5648A">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 05:40:51 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="1F398AF1-A9ED-CE57-4A13-9271B8C381CA">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 05:41:31 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>90 CHAR</dataTypeSize>
+<ownDataTypeParameters>90 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4F6AC0F8-C3E3-B18E-389D-6AC5CD5F2F8B" name="RESIDENCIA PK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-28 00:45:42 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>145EDA77-3078-8388-A36E-7E210D9B09A2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

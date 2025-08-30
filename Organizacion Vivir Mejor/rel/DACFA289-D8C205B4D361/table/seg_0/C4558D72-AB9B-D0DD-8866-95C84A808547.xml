@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C4558D72-AB9B-D0DD-8866-95C84A808547" name="MEDICO">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>1B7F96BC-3FE9-997C-A055-3DF7651E7367</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="416712B4-A0A5-1A9A-A2A9-0DC0E8E1DA17">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>D51B6E91-6E69-6C58-C334-A18351E29DBF</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="57CA4770-EF33-1756-805D-E88DFFC2ABE9" referredColumn="63BE1C13-1109-03DC-2446-FA23C20C3944"/>
+</associations>
+</Column>
+<Column name="especialidad" id="3C8CC9CE-7951-D5B6-BD24-D139CCEE97A6">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>23A3A715-6D9B-B67F-0F76-872093743940</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MEDICO_rut" id="40B9852C-7139-4653-9EE3-AAE222A47193">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>DBE67BD8-CF5F-761D-E37B-47D373265E66</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B2603058-102B-6831-73F3-2C7D6434787B" referredColumn="416712B4-A0A5-1A9A-A2A9-0DC0E8E1DA17"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5EE0191E-9227-3E9C-AC83-9DBA10F48E2C" name="MEDICO_PK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>B221FA61-65DB-2939-C5C6-97FB5DC03E59</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="416712B4-A0A5-1A9A-A2A9-0DC0E8E1DA17"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A4BFAF0A-41A4-9BEC-3434-4F6472BBBB0C" name="MEDICO_PERSONAL_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>54A3E821-5BF0-7CDA-1589-D8D972571492</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="416712B4-A0A5-1A9A-A2A9-0DC0E8E1DA17"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="359E4398-EB1D-1120-36F5-F08AD711826A" name="MEDICO_MEDICO_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>3C292D7B-CA5E-43B0-FB52-F9D46C66DEB2</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40B9852C-7139-4653-9EE3-AAE222A47193"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

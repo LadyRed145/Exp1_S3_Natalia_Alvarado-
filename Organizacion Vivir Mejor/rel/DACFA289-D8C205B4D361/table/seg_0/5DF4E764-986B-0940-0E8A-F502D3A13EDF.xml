@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5DF4E764-986B-0940-0E8A-F502D3A13EDF" name="PERSONA">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>D39F1C45-BEC7-9218-91C3-57778805EABF</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="526DCB80-E418-F926-BCBF-1C1A8E505440">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>D51B6E91-6E69-6C58-C334-A18351E29DBF</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="A836E4EF-A7DC-E7AD-DB6E-96AB2D4F624C">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>3661D383-CC0A-35EF-C41B-D7B47C47FCC5</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="edad" id="7D231975-2B7B-9E90-29D1-80051599267E">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>F69BF8AB-9102-3EF4-3C1F-1059E45CF6E9</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="5BD29652-9520-BA66-FFB0-D78DE4FB7A6A">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>E8ADD58A-6DC1-5CC0-3EE6-8BD2094887DE</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="74BE0681-6364-D8F5-B216-0C80792D6310">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>7C4A9896-F9DC-9423-54B7-7AE54534B652</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>145 CHAR</dataTypeSize>
+<ownDataTypeParameters>145 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E926BA5F-D888-0B20-9939-D1250E4CA312" name="PERSONA_PK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>B221FA61-65DB-2939-C5C6-97FB5DC03E59</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="526DCB80-E418-F926-BCBF-1C1A8E505440"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

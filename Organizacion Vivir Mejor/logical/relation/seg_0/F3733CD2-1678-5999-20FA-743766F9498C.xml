@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="apoderado_contrato" directorySegmentName="seg_0" id="F3733CD2-1678-5999-20FA-743766F9498C">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-27 07:21:04 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<sourcePk>B221FA61-65DB-2939-C5C6-97FB5DC03E59</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>firma:</nameOnSource>
+<nameOnTarget>firmado por:</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>4ADE88F4-DDC7-188C-1A6A-03AC4474112A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B2FABB24-9C62-E8DB-9E4F-7E8B32ECEB2D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

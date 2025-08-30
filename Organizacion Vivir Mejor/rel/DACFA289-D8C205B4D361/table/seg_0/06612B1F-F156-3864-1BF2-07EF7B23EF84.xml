@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="06612B1F-F156-3864-1BF2-07EF7B23EF84" name="HABITACION">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>A60289FE-3DBE-5944-3759-C456D1B8DF4C</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo_habitacion" id="A538D061-4674-EDB8-AE35-49A4FC4D4DA2">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>638E6DC9-6F45-606E-5046-29E4D4C49994</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero" id="5767A95F-D18D-F3DB-AFB8-00EC02887A4A">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>9970E2C7-E0AE-8718-7E20-58ABD800E202</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="4EB71E0D-966C-73C2-51A2-ADAC0A135FA2">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>78D31603-C7C4-2D7E-A002-6BD84B12276E</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="06B19022-1E41-4DBC-17B9-8C777876BB65">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>9B2A8973-8D7E-1C78-D4D1-53E5A706D004</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESIDENCIA_codigo_residencia" id="E2507B7F-A077-45C7-63C4-60F90164612B">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>BBD0B861-0EBB-3E53-138E-4C2467FBE2D0</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="097F0390-73AF-4752-F57E-B49E89D02B54" referredColumn="37F1978F-4FE5-C7FD-85E9-9FCBF4F5B571"/>
+</associations>
+</Column>
+<Column name="RESIDENTE_rut" id="55844721-3768-D0D4-52BF-574D3DD11CD7">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>FD6F074A-0F06-003D-1295-2B304DFA5F85</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="97555F92-8340-B876-132E-8957E6FCE89D" referredColumn="172BC40B-9217-D494-D37D-F5D90829FD7E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="49C87357-6D52-5905-FEFC-738C85301646" name="HABITACION_PK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>B215718C-1598-D397-87CC-91E0590E3140</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A538D061-4674-EDB8-AE35-49A4FC4D4DA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FDBE889B-FADD-283B-2C48-9E0C824E13BE" name="HABITACION__IDX">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>BCB0AA03-C6F8-9189-3C4E-1AA0341897F3</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="55844721-3768-D0D4-52BF-574D3DD11CD7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C6129BD9-3A88-8FE3-3E61-7E3FB74EAE5D" name="HABITACION_RESIDENCIA_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>C353F8AF-7657-3EB3-967A-197EF45ED3C6</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E2507B7F-A077-45C7-63C4-60F90164612B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5ECF3192-96DC-DC59-8D5B-FBCCD3A983BB" name="HABITACION_RESIDENTE_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>BCB0AA03-C6F8-9189-3C4E-1AA0341897F3</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="55844721-3768-D0D4-52BF-574D3DD11CD7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

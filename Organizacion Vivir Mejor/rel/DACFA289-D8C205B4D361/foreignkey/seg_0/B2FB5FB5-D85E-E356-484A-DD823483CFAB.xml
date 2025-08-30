@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B2FB5FB5-D85E-E356-484A-DD823483CFAB" containerWithKeyObject="BB8AC6C6-5322-915B-8C16-E14B6488DEA6" localFKIndex="C2C56C27-7D9B-DD7B-780B-510187CDDFE8" name="ANEXO_CONTRATO_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>E0BDD973-9C51-FB09-FFB0-93FFF3FE5A2D</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<referredTableLongName>CONTRATO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1A28A556-3092-F474-8C2F-5E7E936E3762</referredTableID>
+<keyObject>D8AFAAAB-5F87-DE0F-8EFB-90E3FE260ED7</keyObject>
+<referredKeyID>D8AFAAAB-5F87-DE0F-8EFB-90E3FE260ED7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_contrato</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

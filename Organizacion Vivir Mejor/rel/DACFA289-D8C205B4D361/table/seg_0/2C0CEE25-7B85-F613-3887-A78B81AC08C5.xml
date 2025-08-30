@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2C0CEE25-7B85-F613-3887-A78B81AC08C5" name="APODERADO">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>4ADE88F4-DDC7-188C-1A6A-03AC4474112A</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="08FF3E3F-62F9-D9DD-4D1E-7B23A069DF08">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>D51B6E91-6E69-6C58-C334-A18351E29DBF</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4DFDE4CA-3D76-BE3C-DD14-5159DFBF17E4" referredColumn="526DCB80-E418-F926-BCBF-1C1A8E505440"/>
+</associations>
+</Column>
+<Column name="codigo_apoderado" id="DC0BE345-188C-527A-3FB2-3C85E10D51F8">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>2E4F72A8-6981-3F24-9BC7-410EC2070B89</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F52A6FA2-53AB-2376-9E7C-ABDD5362DDB0" name="APODERADO_PK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>B221FA61-65DB-2939-C5C6-97FB5DC03E59</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08FF3E3F-62F9-D9DD-4D1E-7B23A069DF08"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0D3B46A6-AC75-DC1A-E97D-AA8AAB3B2569" name="APODERADO_PERSONA_FK">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<generatorID>6C9784C5-6A95-6B53-9A1F-B50C0A94AA40</generatorID>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08FF3E3F-62F9-D9DD-4D1E-7B23A069DF08"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

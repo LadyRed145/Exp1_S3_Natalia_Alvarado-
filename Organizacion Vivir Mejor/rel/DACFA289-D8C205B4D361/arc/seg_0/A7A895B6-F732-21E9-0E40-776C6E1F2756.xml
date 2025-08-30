@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="A7A895B6-F732-21E9-0E40-776C6E1F2756" name="FKArc_1">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-30 06:43:01 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>6F37DC28-5B46-AF1B-EB36-3954A279D164</table>
+<fkeys>
+<fkeyID>5DCD3D87-5571-DDA0-F0AA-D95394D0DDB0</fkeyID>
+<fkeyID>684BD819-52EE-9F2F-C910-471254CCCD4D</fkeyID>
+</fkeys>
+</FKArc>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="residente_anexo" directorySegmentName="seg_0" id="A438196B-09D7-B121-9325-0D45E11506B8">
+<createdBy>NataliaAgustin</createdBy>
+<createdTime>2025-08-27 07:17:25 UTC</createdTime>
+<ownerDesignName>Organizacion Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="DACFA289-F9CA-3710-2224-D8C205B4D361" value="true"/>
+</engineerTo>
+<sourcePk>B221FA61-65DB-2939-C5C6-97FB5DC03E59</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>tiene:</nameOnSource>
+<nameOnTarget>corresponde a:</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B45E8458-6987-20E1-97FA-54955EC5F096</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E925891C-7460-19DA-5EFC-A6CA94248033</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
